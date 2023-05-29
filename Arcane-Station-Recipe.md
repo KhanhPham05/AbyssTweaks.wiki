@@ -1,0 +1,8 @@
+There are 3 ways you can define how your recipe and ingredients **are placed**.
+
+### Full Circle Recipe
+
+** Syntax:** `arcaneStation.addFullCircleRecipe(String recipeName, IItemStack output, IIngredient ingredient, IIngredient center)`
+
+This method will tell the game to generate a recipe that define the whole circle of the station will have the same type of `ingredient`.
+
