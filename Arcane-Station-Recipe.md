@@ -1,4 +1,10 @@
+# Arcane Station Recipe
+
+This is the tutorial page for adding recipes for the Arcane Station
+
 There are 3 ways you can define how your recipe and ingredients **are placed**.
+
+
 
 ### Full Circle Recipe
 
