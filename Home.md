@@ -6,7 +6,7 @@ This wiki page will show you how to write correct Zen Scripts. And this will req
 
 Links : 
 
-- [Arcane Station Recipe](https://github.com/KhanhPham05/AbyssTweaks/wiki/Arcane-Station-Recipe)
+- [Arcane Station Recipe](https://github.com/KhanhPham05/AbyssTweaks/wiki/Arcane-Workbench-Recipe)
 
 - [Somnium Infusing Recipe](https://github.com/KhanhPham05/AbyssTweaks/wiki/Somnium-Infusing-Recipe)
 
