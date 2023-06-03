@@ -7,8 +7,6 @@ There are 4 ways you can define how your recipe and ingredients **are placed**.
 [Click here](https://github.com/KhanhPham05/AbyssTweaks/blob/master/src/main/java/com/khanhpham/abysstweaks/ct/managers/ArcaneRecipeManager.java#L28)
 to see more inside the code
 
-![](images/2023-05-29_17.09.07.png)
-
 ## 1. Full Circle Recipe
 
 **Syntax
