@@ -6,8 +6,8 @@ This wiki page will show you how to write correct Zen Scripts. And this will req
 
 Links : 
 
-- [Arcane Station Recipe](https://github.com/KhanhPham05/AbyssTweaks/wiki/Arcane-Station-Recipe#arcane-station-recipe)
+- [Arcane Station Recipe](https://github.com/KhanhPham05/AbyssTweaks/wiki/Arcane-Station-Recipe)
 
-- Somnium Infusing Recipe
+- [Somnium Infusing Recipe](https://github.com/KhanhPham05/AbyssTweaks/wiki/Somnium-Infusing-Recipe)
 
-- Mortar And Pestle Recipe
+- [Mortar And Pestle Recipe](https://github.com/KhanhPham05/AbyssTweaks/wiki/Mortar-And-Pestle-Recipe)
